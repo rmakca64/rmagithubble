@@ -1,0 +1,6 @@
+# Genel Gecici Dosyalar
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
